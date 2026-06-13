@@ -184,7 +184,7 @@ Dispatch priority: **BESS discharge → curtail renewables → shed load** (chea
 
 ## Team
 
-Mengyu Zhang · Chen Zhao · Cici · Yang Xu · Weiting Liang
+Mengyu Zhang (zhangmy0901@gmail.com) · Chen Zhao · Cici · Yang Xu · Weiting Liang
 
 ---
 
